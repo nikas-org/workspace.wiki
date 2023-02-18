@@ -2,4 +2,4 @@
 
 ### Protocol Labs Network
 
-* [Starmap](./wiki/Starmap)
+* [Starmap](./Starmap)
