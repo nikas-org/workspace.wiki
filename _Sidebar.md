@@ -1,4 +1,4 @@
 # Projects
 
-## Protocol Labs Network
-* Starmap
+### Protocol Labs Network
+* [Starmap](../Starmap)
