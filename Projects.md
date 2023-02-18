@@ -1,3 +1,0 @@
-# Protocol Labs Network
-
-## Starmap
